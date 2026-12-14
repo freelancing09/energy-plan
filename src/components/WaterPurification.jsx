@@ -12,12 +12,14 @@ const purificationSystems = [
   {
     icon: Droplets,
     title: "Reverse Osmosis (RO)",
+     image: "/images/water/ro-system.jpeg",
     description:
       "RO systems use a semi-permeable membrane to reduce dissolved salts and various impurities in water.",
     applications: ["Drinking water", "High TDS water", "Suitable household and commercial setups"],
   },
   {
     icon: Filter,
+    image: "/images/water/uv-water-system.jpeg",
     title: "UV Water Purification",
     description:
       "UV technology uses ultraviolet light to inactivate many microorganisms in water.",
@@ -25,6 +27,7 @@ const purificationSystems = [
   },
   {
     icon: Waves,
+    image: "/images/water/water-filteration.jpeg",
     title: "Water Filtration",
     description:
       "Filtration systems use suitable filter media to remove suspended particles and other targeted impurities.",
@@ -32,6 +35,7 @@ const purificationSystems = [
   },
   {
     icon: ShieldCheck,
+    image: "/images/water/multi-stage-system.jpeg",
     title: "Multi-Stage Purification",
     description:
       "Multiple treatment stages can be combined according to the source water quality and intended use.",
@@ -70,6 +74,11 @@ export default function WaterPurification() {
                 key={system.title}
                 className="rounded-2xl border border-sky-100 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
               >
+                <img
+                  src={system.image}
+                  alt={system.title}
+                  className="mb-5 h-44 w-full rounded-xl object-cover"
+                />
                 <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-sky-100 text-sky-700">
                   <Icon size={28} />
                 </div>

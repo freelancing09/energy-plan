@@ -44,7 +44,7 @@ export default function WaterFAQs() {
   };
 
   return (
-    <section className="bg-white py-20">
+    <section className="bg-blue-300 py-20">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         {/* Section heading */}
         <div className="mb-12 text-center">

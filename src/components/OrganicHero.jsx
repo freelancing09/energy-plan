@@ -18,7 +18,7 @@ export default function OrganicHero() {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=2000&q=85')",
+            "url('https://bountifulearth.blog/wp-content/uploads/2025/04/how-to-grow-organic-vegetables-1024x683.png')",
         }}
       />
 

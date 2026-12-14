@@ -61,6 +61,27 @@ function CoreServices() {
         "Natural food products",
       ],
     },
+
+    {
+      title: "Plan AD & Events",
+
+      description:
+        "Build brand visibility through creative advertising, promotional videos, social media campaigns, outdoor hoardings, digital boards and event branding.",
+
+      image:
+        "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80",
+
+      link: "/advertising-events",
+
+      theme: "green",
+
+      features: [
+        "Digital Ads, Reels & Videos",
+        "Outdoor Hoardings & Digital Boards",
+        "Event Promotion & Branding",
+      ],
+    },
+
   ];
 
   return (
@@ -85,17 +106,15 @@ function CoreServices() {
           </h2>
 
           <p className="mt-5 text-base leading-7 text-slate-600 sm:text-lg">
-
-            From clean energy to pure water and healthier food,
-            we help families and businesses adopt practical,
-            affordable and sustainable solutions.
-
+            From clean energy and pure water to organic living,
+            creative advertising and event promotion, we help
+            families and businesses explore practical solutions.
           </p>
 
         </div>
 
         {/* Service cards */}
-        <div className="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
 
           {services.map((service) => (
             <ServiceCard

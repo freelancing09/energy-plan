@@ -80,14 +80,48 @@ export default function WaterHarvesting() {
         {/* Image and content */}
         <div className="grid items-center gap-12 lg:grid-cols-2">
 
-          <div className="overflow-hidden rounded-2xl shadow-lg">
+
+        <div className="group relative">
+
+          {/* Main nature image */}
+          <div className="relative h-95 overflow-hidden rounded-3xl shadow-2xl sm:h-117.5">
             <img
-              src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1100&q=85"
-              alt="Water flowing in a natural environment"
-              className="h-[350px] w-full object-cover sm:h-[450px]"
+              src="https://www.adaptation-undp.org/sites/default/files/styles/webp/public/news/AFCIA_086_India_SPARC_Waterbody.jpg.webp?itok=-NhyjdwK"
+              alt="Natural waterfall surrounded by greenery"
+              className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+            />
+
+            {/* Image overlay */}
+            <div className="absolute inset-0 bg-linear-to-t from-emerald-950/80 via-transparent to-transparent" />
+
+            <div className="absolute bottom-7 left-7 right-7">
+              <span className="rounded-full border border-white/30 bg-white/15 px-4 py-2 text-xs font-semibold text-white backdrop-blur-md">
+                SUSTAINABLE WATER MANAGEMENT
+              </span>
+
+              <h3 className="mt-4 max-w-sm text-2xl font-bold text-white sm:text-3xl">
+                Protect Every Drop. Preserve Our Future.
+              </h3>
+
+              <p className="mt-2 text-sm leading-6 text-slate-200">
+                Responsible water conservation starts with smarter water management.
+              </p>
+            </div>
+          </div>
+
+          {/* Floating nature image */}
+          <div className="absolute -bottom-7 -right-3 w-36 overflow-hidden rounded-2xl border-4 border-white shadow-xl sm:-right-6 sm:w-48">
+            <img
+              src="https://chunkewatertreatment.com/wp-content/uploads/2022/09/ro-water-treatment-machine-2-e1672103820463.jpg"
+              alt="Green natural landscape"
+              className="h-28 w-full object-cover sm:h-36"
             />
           </div>
 
+          {/* Decorative background */}
+          <div className="absolute -left-4 -top-4 -z-10 h-32 w-32 rounded-full bg-sky-200/60 blur-3xl" />
+
+        </div>
           <div className="grid gap-6 sm:grid-cols-2">
             {harvestingSolutions.map((solution) => {
               const Icon = solution.icon;
@@ -127,7 +161,6 @@ export default function WaterHarvesting() {
               );
             })}
           </div>
-
         </div>
 
         {/* Bottom note */}

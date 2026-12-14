@@ -19,8 +19,8 @@ const solutions = [
       "Natural food choices",
       "Quality-focused sourcing",
     ],
-    image:
-      "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+    image: "/images/organic/organic.jpeg",
+      // "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
   },
   {
     icon: Sprout,
@@ -32,8 +32,8 @@ const solutions = [
       "Vegetable and herb growing",
       "Space-conscious gardening",
     ],
-    image:
-      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+    image: "/images/organic/organic1.jpeg",
+      // "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
   },
   {
     icon: Leaf,
@@ -45,8 +45,8 @@ const solutions = [
       "Responsible cultivation",
       "Sustainable growing methods",
     ],
-    image:
-      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+    image: "/images/organic/organic farming.jpeg",
+      // "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
   },
 ];
 

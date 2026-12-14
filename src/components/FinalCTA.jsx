@@ -28,9 +28,9 @@ export default function FinalCTA() {
         </h2>
 
         <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
-          Whether you are planning a solar installation, exploring water
-          solutions, or looking for organic products, Energy Plan is ready
-          to help you take the next step.
+          Whether you need solar installation, water treatment,
+          organic gardening, or creative advertising and event
+          promotion, Energy Plan is ready to discuss your requirements.
         </p>
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

@@ -1,6 +1,6 @@
 
 
-import { ArrowUpRight, Sun, Droplets, Sprout } from "lucide-react";
+import { ArrowUpRight, Sun, Droplets, Sprout, Megaphone, } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const projects = [
@@ -39,6 +39,18 @@ const projects = [
     icon: Sprout,
     color: "text-green-600",
     bg: "bg-green-100",
+  },
+  {
+    id: 4,
+    title: "Advertising & Event Solutions",
+    category: "Plan AD & Events",
+    description:
+      "Creative advertising, promotional videos, social media campaigns, outdoor hoardings and event branding.",
+    image:
+      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80",
+    icon: Megaphone,
+    color: "text-purple-600",
+    bg: "bg-purple-100",
   },
 ];
 
@@ -100,13 +112,13 @@ export default function ProjectsSection() {
           </h2>
 
           <p className="mt-4 leading-7 text-slate-600">
-            Explore the sustainable solutions Energy Plan offers across
-            renewable energy, water management, and organic living.
+            Explore Energy Plan's solutions across solar energy, water
+            treatment, organic living, and advertising & event services.
           </p>
         </div>
 
         {/* Project Cards */}
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
           {projects.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}

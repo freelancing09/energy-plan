@@ -16,7 +16,7 @@ export default function SolarHero() {
     );
 
   return (
-    <section className="relative min-h-[620px] flex items-center overflow-hidden">
+    <section className="relative min-h-155 flex items-center overflow-hidden">
       {/* Background image */}
       <div
         className="absolute inset-0 bg-cover bg-center"

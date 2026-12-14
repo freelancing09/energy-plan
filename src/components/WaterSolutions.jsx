@@ -22,6 +22,7 @@ const solutions = [
       "Customized household solutions",
     ],
     color: "blue",
+    bgColor: "bg-blue-50",
   },
   {
     icon: Building2,
@@ -35,6 +36,7 @@ const solutions = [
       "Maintenance guidance",
     ],
     color: "cyan",
+    bgColor: "bg-cyan-50",
   },
   {
     icon: Factory,
@@ -48,12 +50,13 @@ const solutions = [
       "Customized capacity planning",
     ],
     color: "green",
+    bgColor: "bg-green-50",
   },
 ];
 
 export default function WaterSolutions() {
   return (
-    <section className="bg-white py-20">
+    <section className="py-20 bg-linear-to-r from-blue-50 via-cyan-50 to-green-50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         {/* Heading */}

@@ -15,10 +15,10 @@ export default function About() {
       <section className="relative overflow-hidden bg-slate-900 py-24 sm:py-32">
         {/* Background image */}
         <div
-          className="absolute inset-0 bg-cover bg-center opacity-20"
+          className="absolute inset-0 bg-cover bg-center opacity-200"
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1600&auto=format&fit=crop&q=80')",
+              "url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')",
           }}
         />
 

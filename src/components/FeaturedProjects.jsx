@@ -32,7 +32,7 @@ const projects = [
     description:
       "Illustrative example of a water purification and filtration solution.",
     image:
-      "https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=1000&q=80",
+      "https://www.iqsdirectory.com/articles/filtration-system/water-filtering-systems/water-filtering-system.jpg",
   },
   {
     id: 4,
@@ -42,7 +42,7 @@ const projects = [
     description:
       "Illustrative example of responsible water management.",
     image:
-      "https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1538300342682-cf57afb97285?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     id: 5,
@@ -64,9 +64,31 @@ const projects = [
     image:
       "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=80",
   },
+
+{
+  id: 7,
+  title: "Outdoor Advertising Campaign",
+  category: "Plan AD & Events",
+  location: "Project location to be confirmed",
+  description:
+    "Illustrative example of outdoor advertising using hoardings, promotional displays, and digital boards.",
+  image:
+    "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=80",
+},
+{
+  id: 8,
+  title: "Digital Marketing & Event Promotion",
+  category: "Plan AD & Events",
+  location: "Project location to be confirmed",
+  description:
+    "Illustrative example of promotional events, digital advertising, and brand visibility campaigns.",
+  image:
+    "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1000&q=80",
+},
+
 ];
 
-const filters = ["All", "Solar", "Water", "Organic"];
+const filters = ["All", "Solar", "Water", "Organic", "Plan AD & Events"];
 
 export default function FeaturedProjects() {
   const [activeFilter, setActiveFilter] = useState("All");
@@ -93,8 +115,8 @@ export default function FeaturedProjects() {
           </h2>
 
           <p className="mt-4 leading-7 text-slate-600">
-            Browse examples across solar energy, water treatment,
-            and organic solutions.
+            Explore examples across solar energy, water treatment,
+            organic gardening, and advertising & event solutions.
           </p>
         </div>
 
